@@ -1,0 +1,5 @@
+com\ecommerce\tests\ProductTest.class
+com\ecommerce\tests\LoginTest.class
+com\ecommerce\tests\E2EFullFlowTest.class
+com\ecommerce\tests\CartTest.class
+com\ecommerce\tests\CheckoutTest.class

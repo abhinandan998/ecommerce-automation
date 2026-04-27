@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+    All 5 test blocks run in PARALLEL — each gets its own thread.
+    Each thread gets its own browser via ThreadLocal in BaseTest.
+
+    parallel="tests"  : Each <test> block runs in its own thread
+    thread-count="5"  : 5 threads = all 5 test blocks run simultaneously
+-->
+<suite name="E-Commerce Test Suite" parallel="tests" thread-count="5">
+
+    <listeners>
+        <listener class-name="com.ecommerce.listeners.TestListener"/>
+        <listener class-name="com.ecommerce.listeners.RetryTransformer"/>
+    </listeners>
+
+    <test name="Login Tests">
+        <classes>
+            <class name="com.ecommerce.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Product Tests">
+        <classes>
+            <class name="com.ecommerce.tests.ProductTest"/>
+        </classes>
+    </test>
+
+    <test name="Cart Tests">
+        <classes>
+            <class name="com.ecommerce.tests.CartTest"/>
+        </classes>
+    </test>
+
+    <test name="Checkout Tests">
+        <classes>
+            <class name="com.ecommerce.tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+    <test name="E2E Full Flow">
+        <classes>
+            <class name="com.ecommerce.tests.E2EFullFlowTest"/>
+        </classes>
+    </test>
+
+</suite>

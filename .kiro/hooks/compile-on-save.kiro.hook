@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Auto Compile on Save",
+  "description": "Automatically runs mvn compile when any Java file is saved, catching compilation errors instantly without waiting for a full test run.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "**/*.java"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "mvn compile -q 2>&1 | tail -5"
+  }
+}

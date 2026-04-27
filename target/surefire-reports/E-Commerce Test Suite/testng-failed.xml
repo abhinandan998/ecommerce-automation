@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="classes" name="Failed suite [E-Commerce Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.ecommerce.listeners.TestListener"/>
+    <listener class-name="com.ecommerce.listeners.RetryTransformer"/>
+  </listeners>
+  <test thread-count="2" parallel="classes" name="Cart Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.ecommerce.tests.CartTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testRemoveProductFromCart"/>
+          <include name="loginAndNavigate"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.ecommerce.tests.CartTest -->
+    </classes>
+  </test> <!-- Cart Tests(failed) -->
+  <test thread-count="2" parallel="classes" name="Checkout Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.ecommerce.tests.CheckoutTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="loginAndNavigate"/>
+          <include name="setUp"/>
+          <include name="testCheckoutValidation" invocation-numbers="0 1 2"/>
+          <include name="testCheckoutOverviewItemCount"/>
+          <include name="testCompleteCheckout" invocation-numbers="0 1"/>
+        </methods>
+      </class> <!-- com.ecommerce.tests.CheckoutTest -->
+    </classes>
+  </test> <!-- Checkout Tests(failed) -->
+</suite> <!-- Failed suite [E-Commerce Test Suite] -->

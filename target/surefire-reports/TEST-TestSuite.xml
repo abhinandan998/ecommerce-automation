@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="458.481" tests="24" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\abasu1\.cache\selenium\chromedriver\win64\147.0.7727.117\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation\target\test-classes;C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation\target\classes;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-java\4.27.0\selenium-java-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-api\4.27.0\selenium-api-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.27.0\selenium-chrome-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.27.0\selenium-chromium-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-json\4.27.0\selenium-json-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.27.0\selenium-manager-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.27.0\selenium-devtools-v129-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v130\4.27.0\selenium-devtools-v130-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v131\4.27.0\selenium-devtools-v131-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.27.0\selenium-devtools-v85-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.27.0\selenium-edge-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.27.0\selenium-firefox-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-http\4.27.0\selenium-http-4.27.0.jar;C:\Users\abasu1\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.27.0\selenium-ie-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.27.0\selenium-remote-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\com\google\guava\guava\33.3.1-jre\guava-33.3.1-jre.jar;C:\Users\abasu1\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\abasu1\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\abasu1\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\abasu1\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\abasu1\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-api\1.44.1\opentelemetry-api-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-context\1.44.1\opentelemetry-context-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.44.1\opentelemetry-exporter-logging-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.44.1\opentelemetry-sdk-common-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.44.1\opentelemetry-sdk-extension-autoconfigure-spi-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.44.1\opentelemetry-sdk-extension-autoconfigure-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.44.1-alpha\opentelemetry-api-incubator-1.44.1-alpha.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.44.1\opentelemetry-sdk-trace-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.44.1\opentelemetry-sdk-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.44.1\opentelemetry-sdk-metrics-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.44.1\opentelemetry-sdk-logs-1.44.1.jar;C:\Users\abasu1\.m2\repository\net\bytebuddy\byte-buddy\1.15.10\byte-buddy-1.15.10.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-os\4.27.0\selenium-os-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.27.0\selenium-safari-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-support\4.27.0\selenium-support-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\abasu1\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\abasu1\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\abasu1\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\abasu1\.m2\repository\io\github\bonigarcia\webdrivermanager\5.9.2\webdrivermanager-5.9.2.jar;C:\Users\abasu1\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\abasu1\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\abasu1\.m2\repository\com\github\docker-java\docker-java\3.4.0\docker-java-3.4.0.jar;C:\Users\abasu1\.m2\repository\com\github\docker-java\docker-java-core\3.4.0\docker-java-core-3.4.0.jar;C:\Users\abasu1\.m2\repository\com\github\docker-java\docker-java-api\3.4.0\docker-java-api-3.4.0.jar;C:\Users\abasu1\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\abasu1\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\abasu1\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\abasu1\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\abasu1\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.4.0\docker-java-transport-httpclient5-3.4.0.jar;C:\Users\abasu1\.m2\repository\com\github\docker-java\docker-java-transport\3.4.0\docker-java-transport-3.4.0.jar;C:\Users\abasu1\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\abasu1\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\abasu1\.m2\repository\org\apache\commons\commons-lang3\3.15.0\commons-lang3-3.15.0.jar;C:\Users\abasu1\.m2\repository\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\abasu1\.m2\repository\commons-codec\commons-codec\1.17.0\commons-codec-1.17.0.jar;C:\Users\abasu1\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\abasu1\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\abasu1\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\abasu1\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\abasu1\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\abasu1\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\abasu1\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\abasu1\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\abasu1\.m2\repository\commons-io\commons-io\2.17.0\commons-io-2.17.0.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Users\abasu1\.jdks\ms-21.0.8\bin"/>
+    <property name="sun.java.command" value="C:\Users\abasu1\AppData\Local\Temp\surefire10174513462320920235\surefirebooter-20260424162012521_3.jar C:\Users\abasu1\AppData\Local\Temp\surefire10174513462320920235 2026-04-24T16-20-12_389-jvmRun1 surefire-20260424162012521_1tmp surefire_0-20260424162012521_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation\target\test-classes;C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation\target\classes;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-java\4.27.0\selenium-java-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-api\4.27.0\selenium-api-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.27.0\selenium-chrome-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.27.0\selenium-chromium-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-json\4.27.0\selenium-json-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.27.0\selenium-manager-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.27.0\selenium-devtools-v129-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v130\4.27.0\selenium-devtools-v130-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v131\4.27.0\selenium-devtools-v131-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.27.0\selenium-devtools-v85-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.27.0\selenium-edge-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.27.0\selenium-firefox-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-http\4.27.0\selenium-http-4.27.0.jar;C:\Users\abasu1\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.27.0\selenium-ie-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.27.0\selenium-remote-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\com\google\guava\guava\33.3.1-jre\guava-33.3.1-jre.jar;C:\Users\abasu1\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\abasu1\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\abasu1\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\abasu1\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\abasu1\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-api\1.44.1\opentelemetry-api-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-context\1.44.1\opentelemetry-context-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.44.1\opentelemetry-exporter-logging-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.44.1\opentelemetry-sdk-common-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.44.1\opentelemetry-sdk-extension-autoconfigure-spi-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.44.1\opentelemetry-sdk-extension-autoconfigure-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.44.1-alpha\opentelemetry-api-incubator-1.44.1-alpha.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.44.1\opentelemetry-sdk-trace-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.44.1\opentelemetry-sdk-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.44.1\opentelemetry-sdk-metrics-1.44.1.jar;C:\Users\abasu1\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.44.1\opentelemetry-sdk-logs-1.44.1.jar;C:\Users\abasu1\.m2\repository\net\bytebuddy\byte-buddy\1.15.10\byte-buddy-1.15.10.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-os\4.27.0\selenium-os-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.27.0\selenium-safari-driver-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\seleniumhq\selenium\selenium-support\4.27.0\selenium-support-4.27.0.jar;C:\Users\abasu1\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\abasu1\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\abasu1\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\abasu1\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\abasu1\.m2\repository\io\github\bonigarcia\webdrivermanager\5.9.2\webdrivermanager-5.9.2.jar;C:\Users\abasu1\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\abasu1\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\abasu1\.m2\repository\com\github\docker-java\docker-java\3.4.0\docker-java-3.4.0.jar;C:\Users\abasu1\.m2\repository\com\github\docker-java\docker-java-core\3.4.0\docker-java-core-3.4.0.jar;C:\Users\abasu1\.m2\repository\com\github\docker-java\docker-java-api\3.4.0\docker-java-api-3.4.0.jar;C:\Users\abasu1\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\abasu1\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\abasu1\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\abasu1\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\abasu1\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.4.0\docker-java-transport-httpclient5-3.4.0.jar;C:\Users\abasu1\.m2\repository\com\github\docker-java\docker-java-transport\3.4.0\docker-java-transport-3.4.0.jar;C:\Users\abasu1\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\abasu1\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\abasu1\.m2\repository\org\apache\commons\commons-lang3\3.15.0\commons-lang3-3.15.0.jar;C:\Users\abasu1\.m2\repository\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\abasu1\.m2\repository\commons-codec\commons-codec\1.17.0\commons-codec-1.17.0.jar;C:\Users\abasu1\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\abasu1\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\abasu1\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\abasu1\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\abasu1\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\abasu1\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\abasu1\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\abasu1\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\abasu1\.m2\repository\commons-io\commons-io\2.17.0\commons-io-2.17.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\abasu1"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Users\abasu1\.jdks\ms-21.0.8"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\abasu1\AppData\Local\Temp\surefire10174513462320920235\surefirebooter-20260424162012521_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.8+9-LTS"/>
+    <property name="user.name" value="abasu1"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-11933218"/>
+    <property name="localRepository" value="C:\Users\abasu1\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\abasu1\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.8"/>
+    <property name="user.dir" value="C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\abasu1\.jdks\ms-21.0.8\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32;C:\Program Files\dotnet\;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Program Files\nodejs\;C:\Program Files\nodejs;C:\Program Files\Infor\BI\Tools\;C:\Program Files\Infor\BI\OLAP\;C:\Program Files\apache-maven-3.9.12-bin\apache-maven-3.9.12\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Git\cmd;C:\Windows\System32;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Users\abasu1\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\abasu1\AppData\Roaming\npm;C:\Program Files\nodejs;C:\Users\abasu1\AppData\Local\Programs\Antigravity\bin;C:\Program Files\apache-maven-3.9.12-bin\apache-maven-3.9.12\bin;C:\Users\abasu1\AppData\Local\Programs\Kiro\bin;c:\Users\abasu1\.kiro\extensions\vscjava.vscode-java-debug-0.59.0-universal\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="21.0.8+9-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testEmptyFields[, some_password, Username is required](1)" classname="com.ecommerce.tests.LoginTest" time="0.967">
+    <system-out><![CDATA[========== SUITE STARTED: E-Commerce Test Suite ==========
+===== Test Block Started: Checkout Tests =====
+===== Test Block Started: Login Tests =====
+===== Test Block Started: Product Tests =====
+===== Test Block Started: E2E Full Flow =====
+===== Test Block Started: Cart Tests =====
+>>> Starting test: testFullE2EFlowWithCookiesAndTabs
+
+=== STEP 1: Login and store session cookies ===
+>>> Starting test: testEmptyFields [, some_password, Username is required]
+<<< PASSED: testEmptyFields [, some_password, Username is required] (0.933s)
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Apr 24, 2026 4:20:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:20:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:20:17 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 24, 2026 4:20:17 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 24, 2026 4:20:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:20:17 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 24, 2026 4:20:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:20:17 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 24, 2026 4:20:18 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:20:18 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testEmptyFields[some_user, , Password is required](2)" classname="com.ecommerce.tests.LoginTest" time="0.497">
+    <system-out><![CDATA[>>> Starting test: testCancelCheckout
+[PASS] Login successful — landed on Products page
+[SCREENSHOT] After Login — Products Page → C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation\screenshots\E2E_After_Login___Products_Page_20260424_162038.png
+[INFO] Cookies captured after login: 1
+[INFO]   Cookie: session-username = standard_user
+
+=== STEP 2: Open Product page in a new tab (cookies carry session) ===
+>>> Starting test: testAddProductToCart
+>>> Starting test: testBackToProducts
+[PASS] Products page loaded in new tab — session preserved via cookies
+[INFO] Product selected: Sauce Labs Backpack | Price: $29.99
+[INFO] Product data saved to cookies
+[PASS] Product added to cart — badge shows: 1
+[SCREENSHOT] After adding product to cart → C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation\screenshots\E2E_After_adding_product_to_cart_20260424_162048.png
+
+=== STEP 3: Open Cart page in a new tab ===
+>>> Starting test: testEmptyFields [some_user, , Password is required]
+<<< PASSED: testEmptyFields [some_user, , Password is required] (0.487s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:20:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:20:38 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testEmptyFields[, , Username is required](3)" classname="com.ecommerce.tests.LoginTest" time="0.514">
+    <system-out><![CDATA[[PASS] Checkout Overview page loaded
+[INFO] Order total: Total: $32.39
+[SCREENSHOT] Checkout Step 2 — Overview → C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation\screenshots\E2E_Checkout_Step_2___Overview_20260424_162108.png
+>>> Starting test: testEmptyFields [, , Username is required]
+<<< PASSED: testEmptyFields [, , Username is required] (0.514s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:21:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:21:06 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidLogin[invalid_user, wrong_password, do not match any user in this service](1)" classname="com.ecommerce.tests.LoginTest" time="1.05">
+    <system-out><![CDATA[>>> Starting test: testProductDetailContent
+>>> Starting test: testCartBadgeCount
+>>> Starting test: testInvalidLogin [invalid_user, wrong_password, do not match any user in this service]
+<<< PASSED: testInvalidLogin [invalid_user, wrong_password, do not match any user in this service] (1.034s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:21:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:21:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidLogin[locked_out_user, secret_sauce, this user has been locked out](2)" classname="com.ecommerce.tests.LoginTest" time="0.61">
+    <system-out><![CDATA[>>> Starting test: testCheckoutOverviewItemCount
+>>> Starting test: testInvalidLogin [locked_out_user, secret_sauce, this user has been locked out]
+<<< PASSED: testInvalidLogin [locked_out_user, secret_sauce, this user has been locked out] (0.61s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:21:33 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:21:33 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 24, 2026 4:21:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:21:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testLoginFromConfig" classname="com.ecommerce.tests.LoginTest" time="2.313">
+    <system-out><![CDATA[>>> Starting test: testLoginFromConfig
+>>> Starting test: testContinueShopping
+<<< PASSED: testLoginFromConfig (7.032s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:22:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:22:09 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidLogin[standard_user, secret_sauce](1)" classname="com.ecommerce.tests.LoginTest" time="7.901">
+    <system-out><![CDATA[>>> Starting test: testValidLogin [standard_user, secret_sauce]
+<<< PASSED: testValidLogin [standard_user, secret_sauce] (7.901s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:22:32 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:22:32 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 24, 2026 4:22:33 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:22:33 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidLogin[visual_user, secret_sauce](2)" classname="com.ecommerce.tests.LoginTest" time="5.391">
+    <system-out><![CDATA[>>> Starting test: testRemoveProductFromCart
+>>> Starting test: testValidLogin [visual_user, secret_sauce]
+>>> Starting test: testCheckoutValidation [, Doe, 12345, First Name is required]
+<<< PASSED: testValidLogin [visual_user, secret_sauce] (5.564s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:22:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:22:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBackToProducts" classname="com.ecommerce.tests.ProductTest" time="5.756">
+    <system-out><![CDATA[[PASS] Cart page loaded in new tab — items: 1
+[INFO] Cookie verified — selected_product_name: Sauce_Labs_Backpack
+[INFO] Cart state saved to cookies
+[SCREENSHOT] Cart page with item → C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation\screenshots\E2E_Cart_page_with_item_20260424_162054.png
+
+=== STEP 4: Complete Checkout in a new tab ===
+<<< PASSED: testBackToProducts (17.932s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:20:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:20:55 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testProductDetailContent" classname="com.ecommerce.tests.ProductTest" time="1.25">
+    <system-out><![CDATA[<<< PASSED: testProductDetailContent (8.768s)
+]]></system-out>
+  </testcase>
+  <testcase name="testProductDetailNavigation" classname="com.ecommerce.tests.ProductTest" time="8.213">
+    <system-out><![CDATA[>>> Starting test: testProductDetailNavigation
+<<< PASSED: testProductDetailNavigation (8.213s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:21:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:21:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 24, 2026 4:21:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:21:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testProductsAreDisplayed" classname="com.ecommerce.tests.ProductTest" time="0.077">
+    <system-out><![CDATA[>>> Starting test: testProductsAreDisplayed
+<<< PASSED: testProductsAreDisplayed (0.077s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:22:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:22:17 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testAddProductToCart" classname="com.ecommerce.tests.CartTest" time="10.336">
+    <system-out><![CDATA[[INFO] Checkout info filled: Test User, 12345
+[INFO] Checkout data saved to cookies
+[SCREENSHOT] Checkout Step 1 — Info filled → C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation\screenshots\E2E_Checkout_Step_1___Info_filled_20260424_162102.png
+<<< PASSED: testAddProductToCart (22.788s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:21:00 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:21:00 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testCartBadgeCount" classname="com.ecommerce.tests.CartTest" time="0.694">
+    <system-out><![CDATA[<<< PASSED: testCartBadgeCount (20.456s)
+]]></system-out>
+  </testcase>
+  <testcase name="testContinueShopping" classname="com.ecommerce.tests.CartTest" time="1.024">
+    <system-out><![CDATA[===== Test Block Finished: Product Tests =====
+<<< PASSED: testContinueShopping (16.879s)
+]]></system-out>
+  </testcase>
+  <testcase name="testRemoveProductFromCart" classname="com.ecommerce.tests.CartTest" time="30.109">
+    <system-out><![CDATA[===== Test Block Finished: Login Tests =====
+<<< PASSED: testRemoveProductFromCart (33.14s)
+]]></system-out>
+  </testcase>
+  <testcase name="testFullE2EFlowWithCookiesAndTabs" classname="com.ecommerce.tests.E2EFullFlowTest" time="1.56">
+    <system-out><![CDATA[
+=== STEP 5: Verify order completion ===
+[PASS] Order confirmed: Thank you for your order!
+[INFO] Order status and timestamp saved to cookies
+[SCREENSHOT] Order Complete — Confirmation Page → C:\Users\abasu1\Downloads\Kiro_dev\practice\ecommerce-automation\screenshots\E2E_Order_Complete___Confirmation_Page_20260424_162113.png
+
+=== STEP 6: All stored cookies (session data) ===
+[INFO] Total cookies stored: 11
+[INFO] checkout_firstname = Test<br>order_status = completed<br>checkout_postal = 12345<br>session-username = standard_user<br>cart_verified = true<br>order_timestamp = 1777027873602<br>selected_product_price = 29.99<br>order_total = 32.39<br>checkout_lastname = User<br>selected_product_name = Sauce_Labs_Backpack<br>cart_item_count = 1<br>
+
+=== STEP 7: Closing all tabs and quitting browser ===
+[INFO] Open tabs before closing: 4
+[INFO] Closed tab 4: Swag Labs
+[INFO] Closed tab 3: Swag Labs
+[INFO] Closed tab 2: Swag Labs
+[PASS] All tabs closed. Browser will quit via tearDown().
+[INFO] E2E Flow: Login → Product (new tab) → Cart (new tab) → Checkout (new tab) → Order Complete → Close All
+<<< PASSED: testFullE2EFlowWithCookiesAndTabs (56.553s)
+]]></system-out>
+  </testcase>
+  <testcase name="testCancelCheckout" classname="com.ecommerce.tests.CheckoutTest" time="4.698">
+    <system-out><![CDATA[===== Test Block Finished: E2E Full Flow =====
+<<< PASSED: testCancelCheckout (38.48s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:21:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:21:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testCheckoutOverviewItemCount" classname="com.ecommerce.tests.CheckoutTest" time="1.542">
+    <system-out><![CDATA[<<< PASSED: testCheckoutOverviewItemCount (47.616s)
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckoutValidation[, Doe, 12345, First Name is required](1)" classname="com.ecommerce.tests.CheckoutTest" time="37.196">
+    <system-out><![CDATA[===== Test Block Finished: Cart Tests =====
+<<< PASSED: testCheckoutValidation [, Doe, 12345, First Name is required] (37.195s)
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckoutValidation[John, , 12345, Last Name is required](2)" classname="com.ecommerce.tests.CheckoutTest" time="36.761">
+    <system-out><![CDATA[>>> Starting test: testCheckoutValidation [John, , 12345, Last Name is required]
+<<< PASSED: testCheckoutValidation [John, , 12345, Last Name is required] (36.761s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:23:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:23:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testCheckoutValidation[John, Doe, , Postal Code is required](3)" classname="com.ecommerce.tests.CheckoutTest" time="36.463">
+    <system-out><![CDATA[>>> Starting test: testCheckoutValidation [John, Doe, , Postal Code is required]
+<<< PASSED: testCheckoutValidation [John, Doe, , Postal Code is required] (36.464s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:24:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:24:30 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testCompleteCheckout[John, Doe, 12345](1)" classname="com.ecommerce.tests.CheckoutTest" time="52.864">
+    <system-out><![CDATA[>>> Starting test: testCompleteCheckout [John, Doe, 12345]
+<<< PASSED: testCompleteCheckout [John, Doe, 12345] (52.863s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:25:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:25:26 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testCompleteCheckout[Jane, Smith, 67890](2)" classname="com.ecommerce.tests.CheckoutTest" time="52.544">
+    <system-out><![CDATA[>>> Starting test: testCompleteCheckout [Jane, Smith, 67890]
+<<< PASSED: testCompleteCheckout [Jane, Smith, 67890] (52.543s)
+]]></system-out>
+    <system-err><![CDATA[Apr 24, 2026 4:26:39 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 24, 2026 4:26:39 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

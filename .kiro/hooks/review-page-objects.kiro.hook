@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Review Page Objects",
+  "description": "When a Page Object file is modified, the agent reviews it to ensure it follows the Page Object Model pattern — proper constructor, WebElement annotations, and method naming conventions.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "**/pages/*.java"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Review this Page Object file for POM best practices: 1) Constructor takes WebDriver, 2) Uses @FindBy or By locators as private fields, 3) Public methods return page objects or values, 4) No assertions in page objects, 5) Proper Javadoc. Report any violations concisely."
+  }
+}

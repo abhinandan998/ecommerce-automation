@@ -1,0 +1,6 @@
+{
+    "java.jdt.ls.java.home": "C:\\Users\\abasu1\\.jdks\\openjdk-25.0.1",
+    "java.import.maven.enabled": true,
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "automatic"
+}

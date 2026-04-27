@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="24" passed="24" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-24T16:20:13 IST" name="E-Commerce Test Suite" finished-at="2026-04-24T16:27:51 IST" duration-ms="457612">
+    <groups>
+    </groups>
+    <test started-at="2026-04-24T16:20:13 IST" name="E2E Full Flow" finished-at="2026-04-24T16:21:15 IST" duration-ms="61644">
+      <class name="com.ecommerce.tests.E2EFullFlowTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.E2EFullFlowTest@49c90a9c]" started-at="2026-04-24T16:20:13 IST" name="setUp" finished-at="2026-04-24T16:20:17 IST" duration-ms="3847" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFullE2EFlowWithCookiesAndTabs()[pri:0, instance:com.ecommerce.tests.E2EFullFlowTest@49c90a9c]" started-at="2026-04-24T16:20:17 IST" name="testFullE2EFlowWithCookiesAndTabs" description="Full E2E: Login → Cookies → New Tabs → Cart → Checkout → Close All" finished-at="2026-04-24T16:21:13 IST" duration-ms="56553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFullE2EFlowWithCookiesAndTabs -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.E2EFullFlowTest@49c90a9c]" started-at="2026-04-24T16:21:13 IST" name="tearDown" finished-at="2026-04-24T16:21:15 IST" duration-ms="1184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.ecommerce.tests.E2EFullFlowTest -->
+    </test> <!-- E2E Full Flow -->
+    <test started-at="2026-04-24T16:20:13 IST" name="Product Tests" finished-at="2026-04-24T16:22:29 IST" duration-ms="135465">
+      <class name="com.ecommerce.tests.ProductTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:20:13 IST" name="setUp" finished-at="2026-04-24T16:20:17 IST" duration-ms="3924" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:20:17 IST" name="loginAndNavigate" finished-at="2026-04-24T16:20:40 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="22650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testBackToProducts()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:20:40 IST" name="testBackToProducts" description="Verify navigating back from product detail to products list" finished-at="2026-04-24T16:20:58 IST" duration-ms="17932" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBackToProducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:20:58 IST" name="tearDown" finished-at="2026-04-24T16:20:58 IST" duration-ms="776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:20:58 IST" name="setUp" finished-at="2026-04-24T16:21:00 IST" duration-ms="1882" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:21:00 IST" name="loginAndNavigate" finished-at="2026-04-24T16:21:22 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="21378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testProductDetailContent()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:21:22 IST" name="testProductDetailContent" description="Verify product detail page shows price and description" finished-at="2026-04-24T16:21:30 IST" duration-ms="8768" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDetailContent -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:21:30 IST" name="tearDown" finished-at="2026-04-24T16:21:33 IST" duration-ms="2575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:21:33 IST" name="setUp" finished-at="2026-04-24T16:21:36 IST" duration-ms="2946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:21:36 IST" name="loginAndNavigate" finished-at="2026-04-24T16:21:58 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="21722" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testProductDetailNavigation()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:21:58 IST" name="testProductDetailNavigation" description="Verify clicking a product opens its detail page" finished-at="2026-04-24T16:22:06 IST" duration-ms="8213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDetailNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:22:06 IST" name="tearDown" finished-at="2026-04-24T16:22:06 IST" duration-ms="449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:22:06 IST" name="setUp" finished-at="2026-04-24T16:22:09 IST" duration-ms="2417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:22:09 IST" name="loginAndNavigate" finished-at="2026-04-24T16:22:28 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="19355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testProductsAreDisplayed()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:22:28 IST" name="testProductsAreDisplayed" description="Verify products are displayed on the home page" finished-at="2026-04-24T16:22:28 IST" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductsAreDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.ProductTest@6cd24612]" started-at="2026-04-24T16:22:28 IST" name="tearDown" finished-at="2026-04-24T16:22:29 IST" duration-ms="336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.ecommerce.tests.ProductTest -->
+    </test> <!-- Product Tests -->
+    <test started-at="2026-04-24T16:20:13 IST" name="Login Tests" finished-at="2026-04-24T16:23:01 IST" duration-ms="167516">
+      <class name="com.ecommerce.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:20:13 IST" name="setUp" finished-at="2026-04-24T16:20:17 IST" duration-ms="3844" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="navigateToLogin()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:20:17 IST" name="navigateToLogin" finished-at="2026-04-24T16:20:30 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="12976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToLogin -->
+        <test-method signature="testEmptyFields(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:20:30 IST" name="testEmptyFields" description="Verify error for empty fields" data-provider="emptyFieldData" finished-at="2026-04-24T16:20:31 IST" duration-ms="933" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[some_password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Username is required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:20:31 IST" name="tearDown" finished-at="2026-04-24T16:20:35 IST" duration-ms="3887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:20:35 IST" name="setUp" finished-at="2026-04-24T16:20:38 IST" duration-ms="2888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="navigateToLogin()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:20:38 IST" name="navigateToLogin" finished-at="2026-04-24T16:20:52 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="14183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToLogin -->
+        <test-method signature="testEmptyFields(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:20:52 IST" name="testEmptyFields" description="Verify error for empty fields" data-provider="emptyFieldData" finished-at="2026-04-24T16:20:52 IST" duration-ms="487" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[some_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Password is required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:20:52 IST" name="tearDown" finished-at="2026-04-24T16:20:53 IST" duration-ms="707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:20:53 IST" name="setUp" finished-at="2026-04-24T16:20:55 IST" duration-ms="2115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="navigateToLogin()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:20:55 IST" name="navigateToLogin" finished-at="2026-04-24T16:21:12 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="16776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToLogin -->
+        <test-method signature="testEmptyFields(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:12 IST" name="testEmptyFields" description="Verify error for empty fields" data-provider="emptyFieldData" finished-at="2026-04-24T16:21:12 IST" duration-ms="514" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Username is required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:12 IST" name="tearDown" finished-at="2026-04-24T16:21:13 IST" duration-ms="503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:13 IST" name="setUp" finished-at="2026-04-24T16:21:15 IST" duration-ms="1834" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="navigateToLogin()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:15 IST" name="navigateToLogin" finished-at="2026-04-24T16:21:29 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="14374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToLogin -->
+        <test-method signature="testInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:29 IST" name="testInvalidLogin" description="Verify error message with invalid credentials" data-provider="invalidCredentials" finished-at="2026-04-24T16:21:30 IST" duration-ms="1034" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[invalid_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrong_password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[do not match any user in this service]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:30 IST" name="tearDown" finished-at="2026-04-24T16:21:31 IST" duration-ms="858" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:31 IST" name="setUp" finished-at="2026-04-24T16:21:33 IST" duration-ms="1708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="navigateToLogin()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:33 IST" name="navigateToLogin" finished-at="2026-04-24T16:21:46 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="13709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToLogin -->
+        <test-method signature="testInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:46 IST" name="testInvalidLogin" description="Verify error message with invalid credentials" data-provider="invalidCredentials" finished-at="2026-04-24T16:21:47 IST" duration-ms="610" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[this user has been locked out]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:47 IST" name="tearDown" finished-at="2026-04-24T16:21:47 IST" duration-ms="352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:47 IST" name="setUp" finished-at="2026-04-24T16:21:50 IST" duration-ms="2497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="navigateToLogin()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:21:50 IST" name="navigateToLogin" finished-at="2026-04-24T16:22:08 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="17580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToLogin -->
+        <test-method signature="testLoginFromConfig()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:22:08 IST" name="testLoginFromConfig" description="Verify login using config file credentials" finished-at="2026-04-24T16:22:15 IST" duration-ms="7032" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginFromConfig -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:22:15 IST" name="tearDown" finished-at="2026-04-24T16:22:15 IST" duration-ms="925" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:22:15 IST" name="setUp" finished-at="2026-04-24T16:22:17 IST" duration-ms="1806" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="navigateToLogin()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:22:17 IST" name="navigateToLogin" finished-at="2026-04-24T16:22:31 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="14200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToLogin -->
+        <test-method signature="testValidLogin(java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:22:31 IST" name="testValidLogin" description="Verify successful login with valid credentials" data-provider="validCredentials" finished-at="2026-04-24T16:22:39 IST" duration-ms="7901" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:22:39 IST" name="tearDown" finished-at="2026-04-24T16:22:40 IST" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:22:40 IST" name="setUp" finished-at="2026-04-24T16:22:41 IST" duration-ms="1606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="navigateToLogin()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:22:41 IST" name="navigateToLogin" finished-at="2026-04-24T16:22:54 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="13015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToLogin -->
+        <test-method signature="testValidLogin(java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:22:54 IST" name="testValidLogin" description="Verify successful login with valid credentials" data-provider="validCredentials" finished-at="2026-04-24T16:23:00 IST" duration-ms="5564" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[visual_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.LoginTest@61c4eee0]" started-at="2026-04-24T16:23:00 IST" name="tearDown" finished-at="2026-04-24T16:23:01 IST" duration-ms="600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.ecommerce.tests.LoginTest -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-04-24T16:20:13 IST" name="Cart Tests" finished-at="2026-04-24T16:23:25 IST" duration-ms="191958">
+      <class name="com.ecommerce.tests.CartTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:20:13 IST" name="setUp" finished-at="2026-04-24T16:20:17 IST" duration-ms="4107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:20:17 IST" name="loginAndNavigate" finished-at="2026-04-24T16:20:39 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="22187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testAddProductToCart()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:20:39 IST" name="testAddProductToCart" description="Verify adding a product to cart from product detail page" finished-at="2026-04-24T16:21:02 IST" duration-ms="22788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddProductToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:21:02 IST" name="tearDown" finished-at="2026-04-24T16:21:04 IST" duration-ms="1430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:21:04 IST" name="setUp" finished-at="2026-04-24T16:21:06 IST" duration-ms="2091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:21:06 IST" name="loginAndNavigate" finished-at="2026-04-24T16:21:27 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="21015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testCartBadgeCount()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:21:27 IST" name="testCartBadgeCount" description="Verify cart badge updates when item is added" finished-at="2026-04-24T16:21:47 IST" duration-ms="20456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartBadgeCount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:21:47 IST" name="tearDown" finished-at="2026-04-24T16:21:48 IST" duration-ms="410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:21:48 IST" name="setUp" finished-at="2026-04-24T16:21:51 IST" duration-ms="3682" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:21:51 IST" name="loginAndNavigate" finished-at="2026-04-24T16:22:12 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="20971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testContinueShopping()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:22:12 IST" name="testContinueShopping" description="Verify continue shopping returns to products page" finished-at="2026-04-24T16:22:29 IST" duration-ms="16879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContinueShopping -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:22:29 IST" name="tearDown" finished-at="2026-04-24T16:22:30 IST" duration-ms="420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:22:30 IST" name="setUp" finished-at="2026-04-24T16:22:32 IST" duration-ms="2483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:22:32 IST" name="loginAndNavigate" finished-at="2026-04-24T16:22:52 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="19512" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testRemoveProductFromCart()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:22:52 IST" name="testRemoveProductFromCart" description="Verify removing a product from the cart" finished-at="2026-04-24T16:23:25 IST" duration-ms="33140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRemoveProductFromCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CartTest@14bdbc74]" started-at="2026-04-24T16:23:25 IST" name="tearDown" finished-at="2026-04-24T16:23:25 IST" duration-ms="325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.ecommerce.tests.CartTest -->
+    </test> <!-- Cart Tests -->
+    <test started-at="2026-04-24T16:20:13 IST" name="Checkout Tests" finished-at="2026-04-24T16:27:51 IST" duration-ms="457610">
+      <class name="com.ecommerce.tests.CheckoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:20:13 IST" name="setUp" finished-at="2026-04-24T16:20:18 IST" duration-ms="4837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:20:18 IST" name="loginAndNavigate" finished-at="2026-04-24T16:20:38 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="20207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testCancelCheckout()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:20:38 IST" name="testCancelCheckout" description="Verify cancel from checkout returns to cart" finished-at="2026-04-24T16:21:17 IST" duration-ms="38480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCancelCheckout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:21:17 IST" name="tearDown" finished-at="2026-04-24T16:21:18 IST" duration-ms="962" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:21:18 IST" name="setUp" finished-at="2026-04-24T16:21:19 IST" duration-ms="1663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:21:19 IST" name="loginAndNavigate" finished-at="2026-04-24T16:21:42 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="22759" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testCheckoutOverviewItemCount()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:21:42 IST" name="testCheckoutOverviewItemCount" description="Verify checkout overview shows correct item count" finished-at="2026-04-24T16:22:30 IST" duration-ms="47616" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutOverviewItemCount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:22:30 IST" name="tearDown" finished-at="2026-04-24T16:22:30 IST" duration-ms="574" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:22:30 IST" name="setUp" finished-at="2026-04-24T16:22:33 IST" duration-ms="2889" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:22:33 IST" name="loginAndNavigate" finished-at="2026-04-24T16:22:55 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="21468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testCheckoutValidation(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:22:55 IST" name="testCheckoutValidation" description="Verify checkout validation errors" data-provider="invalidCheckoutInfo" finished-at="2026-04-24T16:23:32 IST" duration-ms="37195" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Doe]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[First Name is required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:23:32 IST" name="tearDown" finished-at="2026-04-24T16:23:32 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:23:32 IST" name="setUp" finished-at="2026-04-24T16:23:34 IST" duration-ms="1471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:23:34 IST" name="loginAndNavigate" finished-at="2026-04-24T16:23:52 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="18028" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testCheckoutValidation(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:23:52 IST" name="testCheckoutValidation" description="Verify checkout validation errors" data-provider="invalidCheckoutInfo" finished-at="2026-04-24T16:24:28 IST" duration-ms="36761" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[John]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Last Name is required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:24:28 IST" name="tearDown" finished-at="2026-04-24T16:24:29 IST" duration-ms="346" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:24:29 IST" name="setUp" finished-at="2026-04-24T16:24:30 IST" duration-ms="1475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:24:30 IST" name="loginAndNavigate" finished-at="2026-04-24T16:24:48 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="17985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testCheckoutValidation(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:24:48 IST" name="testCheckoutValidation" description="Verify checkout validation errors" data-provider="invalidCheckoutInfo" finished-at="2026-04-24T16:25:25 IST" duration-ms="36464" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[John]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Doe]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Postal Code is required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:25:25 IST" name="tearDown" finished-at="2026-04-24T16:25:25 IST" duration-ms="376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:25:25 IST" name="setUp" finished-at="2026-04-24T16:25:26 IST" duration-ms="1384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:25:26 IST" name="loginAndNavigate" finished-at="2026-04-24T16:25:45 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="18156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testCompleteCheckout(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:25:45 IST" name="testCompleteCheckout" description="Verify complete checkout flow" data-provider="checkoutInfo" finished-at="2026-04-24T16:26:37 IST" duration-ms="52863" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[John]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Doe]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCompleteCheckout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:26:37 IST" name="tearDown" finished-at="2026-04-24T16:26:38 IST" duration-ms="369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:26:38 IST" name="setUp" finished-at="2026-04-24T16:26:39 IST" duration-ms="1499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:26:39 IST" name="loginAndNavigate" finished-at="2026-04-24T16:26:58 IST" depends-on-methods="com.ecommerce.base.BaseTest.setUp" duration-ms="18452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testCompleteCheckout(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:26:58 IST" name="testCompleteCheckout" description="Verify complete checkout flow" data-provider="checkoutInfo" finished-at="2026-04-24T16:27:50 IST" duration-ms="52543" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Jane]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Smith]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[67890]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCompleteCheckout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ecommerce.tests.CheckoutTest@1e4f4a5c]" started-at="2026-04-24T16:27:50 IST" name="tearDown" finished-at="2026-04-24T16:27:51 IST" duration-ms="363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.ecommerce.tests.CheckoutTest -->
+    </test> <!-- Checkout Tests -->
+  </suite> <!-- E-Commerce Test Suite -->
+</testng-results>

@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Code Quality Gate",
+  "description": "Reviews every code write operation to ensure it follows the project's Selenium + TestNG conventions: proper waits (no Thread.sleep in page objects), TestListener logging, screenshot usage, and thread-safe patterns.",
+  "version": "1",
+  "when": {
+    "type": "preToolUse",
+    "toolTypes": [
+      "write"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Before writing this code, verify: 1) No Thread.sleep in page objects (use WaitUtils), 2) Test methods use TestListener.logStep/logPass/logScreenshot for reporting, 3) WebDriver usage is thread-safe (ThreadLocal pattern), 4) No hardcoded credentials. If all checks pass, approve the write. If not, suggest fixes."
+  }
+}
